@@ -153,7 +153,7 @@ export const VibeScannerModal: React.FC<VibeScannerModalProps> = ({
                 }`}
               />
               <motion.img
-                src="/images/hero-orb.jpg"
+                src="./images/hero-orb.jpg"
                 alt="Iridescent vibe orb"
                 animate={
                   phase === 'scanning'

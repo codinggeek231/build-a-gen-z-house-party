@@ -32,7 +32,7 @@ import { ChatView } from './components/ChatView';
 import { DumpView } from './components/DumpView';
 import { InviteModal, PingsDrawer } from './components/UtilitySheets';
 
-const STORAGE_KEY = 'afters_party_state_v1';
+const STORAGE_KEY = 'afters_party_state_v2';
 
 const AUTO_REPLIES = [
   { sender: INITIAL_GUESTS[0], text: 'yesss grab a citrus spritz when you hit the kitchen 🫶' },
@@ -62,7 +62,7 @@ export default function App() {
     saved?.profile || {
       name: 'Rory',
       handle: '@rorytonight',
-      avatar: '/images/guest-maya.jpg',
+      avatar: './images/guest-maya.jpg',
       vibeEmoji: '🪩',
       roomId: 'rooftop',
       selectedTags: ['Rooftop', 'Vinyl', 'Photo dump'],

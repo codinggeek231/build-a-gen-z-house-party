@@ -86,21 +86,21 @@ export const OnboardingOverlay: React.FC<OnboardingOverlayProps> = ({
                   <div className="relative w-64 h-64 mb-4">
                     <div className="absolute left-0 top-6 w-40 h-48 rounded-2xl overflow-hidden border-[3px] border-[#0E0B16] shadow-xl -rotate-12 bg-white">
                       <img
-                        src="/images/party-kitchen.jpg"
+                        src="./images/party-kitchen.jpg"
                         alt="Party drinks"
                         className="w-full h-full object-cover"
                       />
                     </div>
                     <div className="absolute right-0 top-4 w-40 h-48 rounded-2xl overflow-hidden border-[3px] border-[#0E0B16] shadow-xl rotate-12 bg-white">
                       <img
-                        src="/images/guest-chloe.jpg"
+                        src="./images/guest-chloe.jpg"
                         alt="Guest vibe"
                         className="w-full h-full object-cover"
                       />
                     </div>
                     <div className="absolute left-1/2 -translate-x-1/2 top-2 w-44 h-52 rounded-2xl overflow-hidden border-[3px] border-[#0E0B16] shadow-2xl rotate-[-2deg] bg-white z-10">
                       <img
-                        src="/images/party-rooftop.jpg"
+                        src="./images/party-rooftop.jpg"
                         alt="Rooftop party"
                         className="w-full h-full object-cover"
                       />
@@ -143,7 +143,7 @@ export const OnboardingOverlay: React.FC<OnboardingOverlayProps> = ({
                     <div className="flex items-center justify-between gap-3 rounded-full p-2 pr-4 bg-gradient-to-r from-[#FF9F43] via-[#FF638A] to-[#FF4D73] -rotate-3 shadow-2xl">
                       <div className="flex items-center gap-2.5">
                         <img
-                          src="/images/guest-maya.jpg"
+                          src="./images/guest-maya.jpg"
                           alt="Maya"
                           className="h-11 w-11 rounded-full object-cover border-2 border-white/60"
                         />
@@ -160,7 +160,7 @@ export const OnboardingOverlay: React.FC<OnboardingOverlayProps> = ({
                     <div className="flex items-center justify-between gap-3 rounded-full p-2 pr-4 bg-gradient-to-r from-[#D9FF66] to-[#B8A3FF] rotate-2 shadow-2xl translate-x-2">
                       <div className="flex items-center gap-2.5">
                         <img
-                          src="/images/guest-dev.jpg"
+                          src="./images/guest-dev.jpg"
                           alt="Dev"
                           className="h-11 w-11 rounded-full object-cover border-2 border-black/10"
                         />
@@ -177,7 +177,7 @@ export const OnboardingOverlay: React.FC<OnboardingOverlayProps> = ({
                     <div className="flex items-center justify-between gap-3 rounded-full p-2 pr-4 bg-gradient-to-r from-[#4958F2] to-[#70E4FF] -rotate-1 shadow-2xl">
                       <div className="flex items-center gap-2.5">
                         <img
-                          src="/images/guest-leo.jpg"
+                          src="./images/guest-leo.jpg"
                           alt="Leo"
                           className="h-11 w-11 rounded-full object-cover border-2 border-white/50"
                         />
@@ -221,7 +221,7 @@ export const OnboardingOverlay: React.FC<OnboardingOverlayProps> = ({
                   <div className="relative mb-6">
                     <div className="w-56 h-56 rounded-[36px] overflow-hidden border-[3px] border-[#0E0B16] shadow-2xl rotate-3 bg-[#171124]">
                       <img
-                        src="/images/hero-orb.jpg"
+                        src="./images/hero-orb.jpg"
                         alt="Holographic vibe orb"
                         className="w-full h-full object-cover scale-125"
                       />

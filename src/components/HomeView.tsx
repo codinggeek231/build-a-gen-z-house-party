@@ -228,7 +228,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
               </div>
               <div className="mt-3 flex items-center gap-2.5">
                 <img
-                  src="/images/guest-maya.jpg"
+                  src="./images/guest-maya.jpg"
                   alt="Maya host"
                   className="h-9 w-9 rounded-full object-cover border-2 border-white/70"
                 />
@@ -263,7 +263,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
               >
                 <div className="h-14 w-14 rounded-2xl overflow-hidden shrink-0 shadow-inner border border-white/30">
                   <img
-                    src="/images/hero-orb.jpg"
+                    src="./images/hero-orb.jpg"
                     alt="Track orb"
                     className="h-full w-full object-cover scale-125 group-hover:scale-150 transition-transform duration-500"
                   />

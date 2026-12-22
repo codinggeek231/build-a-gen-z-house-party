@@ -43,10 +43,10 @@ export const DumpView: React.FC<DumpViewProps> = ({ photos, onLikePhoto, onAddPh
 
   const dropInstantSample = () => {
     const pool = [
-      '/images/party-rooftop.jpg',
-      '/images/party-livingroom.jpg',
-      '/images/party-kitchen.jpg',
-      '/images/guest-maya.jpg',
+      './images/party-rooftop.jpg',
+      './images/party-livingroom.jpg',
+      './images/party-kitchen.jpg',
+      './images/guest-maya.jpg',
     ];
     const picked = pool[Math.floor(Math.random() * pool.length)];
     onAddPhoto(

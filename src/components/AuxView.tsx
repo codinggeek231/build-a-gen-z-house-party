@@ -171,7 +171,7 @@ export const AuxView: React.FC<AuxViewProps> = ({
             <div className="flex flex-col sm:flex-row items-center gap-5">
               <div className="relative h-32 w-32 shrink-0">
                 <img
-                  src="/images/hero-orb.jpg"
+                  src="./images/hero-orb.jpg"
                   alt="Spinning orb"
                   className={`h-full w-full rounded-full object-cover border-2 border-white/30 shadow-[0_0_40px_rgba(255,105,180,0.4)] ${
                     isPlaying ? 'animate-spin' : ''
