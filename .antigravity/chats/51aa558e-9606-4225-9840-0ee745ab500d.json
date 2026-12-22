@@ -40,6 +40,18 @@
       "created_at": "2026-12-22T19:39:44.714Z",
       "sender": "macOS",
       "is_cancelled": false
+    },
+    {
+      "id": "e40bc8b6-5196-4756-8811-3b757715d7e7",
+      "role": "user",
+      "content": "Why can't I see the preview?",
+      "status": "pending",
+      "model": "gemini-helium-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-22T19:42:05.529Z",
+      "sender": "ios",
+      "is_cancelled": false
     }
   ]
 }
