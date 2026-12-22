@@ -1,0 +1,129 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #171124;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Bricolage Grotesque', sans-serif;
+  }
+}
+
+/* Custom iridescent & glass utilities matching reference aesthetics */
+.iridescent-surface {
+  background: linear-gradient(
+    130deg,
+    #f6d5f7 0%,
+    #fbe9d7 24%,
+    #d2f5ff 52%,
+    #e5d4ff 78%,
+    #ffd6e8 100%
+  );
+}
+
+.iridescent-orb-bg {
+  background:
+    radial-gradient(circle at 30% 25%, rgba(255, 140, 200, 0.85), transparent 55%),
+    radial-gradient(circle at 75% 30%, rgba(120, 232, 255, 0.85), transparent 50%),
+    radial-gradient(circle at 55% 75%, rgba(255, 162, 82, 0.9), transparent 55%),
+    linear-gradient(145deg, #b892ff 0%, #ff6b9d 55%, #ffd166 100%);
+}
+
+.lavender-canvas {
+  background:
+    radial-gradient(circle at 12% 8%, rgba(255, 255, 255, 0.35), transparent 36%),
+    radial-gradient(circle at 88% 12%, rgba(217, 255, 102, 0.2), transparent 32%),
+    linear-gradient(180deg, #b9a1ec 0%, #c8b5f5 42%, #ad91ea 100%);
+}
+
+.plum-canvas {
+  background:
+    radial-gradient(circle at 18% 15%, rgba(255, 105, 155, 0.22), transparent 42%),
+    radial-gradient(circle at 85% 22%, rgba(73, 88, 242, 0.28), transparent 45%),
+    radial-gradient(circle at 50% 88%, rgba(196, 176, 242, 0.14), transparent 45%),
+    #171124;
+}
+
+.glass-dark {
+  background: rgba(29, 22, 46, 0.68);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.glass-lavender {
+  background: rgba(255, 255, 255, 0.24);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.38);
+}
+
+.glass-card-light {
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+}
+
+/* Hide scrollbars cleanly for horizontal pill rails */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Ambient float animation */
+@keyframes floatSlow {
+  0%, 100% { transform: translateY(0px) rotate(var(--tilt, 0deg)); }
+  50% { transform: translateY(-6px) rotate(var(--tilt, 0deg)); }
+}
+
+.animate-float-slow {
+  animation: floatSlow 5.5s ease-in-out infinite;
+}
+
+@keyframes orbPulse {
+  0%, 100% { transform: scale(1) rotate(0deg); filter: hue-rotate(0deg); }
+  50% { transform: scale(1.06) rotate(8deg); filter: hue-rotate(18deg); }
+}
+
+.animate-orb {
+  animation: orbPulse 7s ease-in-out infinite;
+}
+
+@keyframes eqBar {
+  0%, 100% { height: 28%; }
+  50% { height: 96%; }
+}
+
+.eq-bar {
+  animation: eqBar 0.75s ease-in-out infinite;
+}
+
+/* Film grain texture for polaroids */
+.film-grain::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.08;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.9) 0.5px, transparent 0.5px);
+  background-size: 3px 3px;
+}
+
+/* Safe area padding for iOS bottom dock */
+.pb-safe {
+  padding-bottom: max(1rem, env(safe-area-inset-bottom));
+}
