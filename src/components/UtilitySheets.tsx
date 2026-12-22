@@ -71,7 +71,7 @@ export const InviteModal: React.FC<InviteModalProps> = ({ open, onClose, onToast
 
           <button
             onClick={copyLink}
-            className="w-full h-13 py-3.5 rounded-full bg-[#171124] text-white font-extrabold text-sm flex items-center justify-center gap-2 hover:bg-[#2A2042] transition-colors"
+            className="w-full py-3.5 rounded-full bg-[#171124] text-white font-extrabold text-sm flex items-center justify-center gap-2 hover:bg-[#2A2042] transition-colors"
           >
             {copied ? (
               <>

@@ -192,7 +192,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
               whileHover={{ scale: 1.03, rotate: -1, zIndex: 30 }}
               whileTap={{ scale: 0.98 }}
               onClick={onOpenScanner}
-              className="relative sm:absolute sm:left-2 sm:top-10 z-20 w-full max-w-[235px] rounded-[28px] bg-white text-[#171124] p-5 text-left shadow-[0_24px_50px_-14px_rgba(33,20,66,0.38)] -rotate-3 transition-shadow"
+              className="relative self-start sm:self-auto sm:absolute sm:left-2 sm:top-10 z-20 w-full max-w-[235px] rounded-[28px] bg-white text-[#171124] p-5 text-left shadow-[0_24px_50px_-14px_rgba(33,20,66,0.38)] -rotate-3 transition-shadow"
             >
               <div className="flex items-center justify-between mb-3">
                 <span className="inline-flex items-center gap-1 text-[11px] font-bold text-[#FF4D73]">
@@ -220,7 +220,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
               whileHover={{ scale: 1.03, rotate: 2, zIndex: 30 }}
               whileTap={{ scale: 0.98 }}
               onClick={() => onNavigate('crowd')}
-              className="relative sm:absolute sm:right-6 sm:top-0 z-10 -mt-3 sm:mt-0 w-full max-w-[235px] rounded-[28px] glass-lavender text-white p-5 text-left shadow-xl rotate-3"
+              className="relative self-end sm:self-auto sm:absolute sm:right-6 sm:top-0 z-10 -mt-5 sm:mt-0 w-full max-w-[235px] rounded-[28px] glass-lavender text-white p-5 text-left shadow-xl rotate-3"
             >
               <div className="text-[11px] font-semibold text-white/80">Tonight’s host</div>
               <div className="font-display text-2xl font-extrabold mt-0.5 leading-tight">
@@ -242,7 +242,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
             {/* Iridescent "Now spinning" card */}
             <motion.div
               whileHover={{ scale: 1.03, rotate: 0, zIndex: 30 }}
-              className="relative sm:absolute sm:right-0 sm:bottom-0 z-20 -mt-2 sm:mt-0 w-full max-w-[245px] rounded-[28px] bg-[#9E82E6]/90 backdrop-blur-xl border border-white/35 text-white p-4 shadow-2xl -rotate-1"
+              className="relative self-center sm:self-auto sm:absolute sm:right-0 sm:bottom-0 z-20 -mt-3 sm:mt-0 w-full max-w-[245px] rounded-[28px] bg-[#9E82E6]/90 backdrop-blur-xl border border-white/35 text-white p-4 shadow-2xl -rotate-1"
             >
               <div className="flex items-center justify-between mb-2">
                 <span className="text-[11px] font-bold text-white/85 flex items-center gap-1.5">
